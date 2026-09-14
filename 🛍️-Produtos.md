@@ -9,3 +9,8 @@ Gerencia o catálogo central de itens comercializados na rede franqueada.
 | `PUT` | `/api/produto/{id}` | `id` (Route), `[FromBody] ProdutoRequestDto` | Atualiza completamente os dados de um produto |
 | `PATCH` | `/api/produto/{id}/status` | `id` (Route), `status` (Query) | Alterna/atualiza o status (`StatusAtivo`) do produto |
 | `DELETE` | `/api/produto/{id}` | `id` (Route) | Remove o produto pelo ID |
+
+
+### Fluxo de Criar Produtos em Lote
+**(POST /api/produto)**
+O processamento em lote recebe uma lista de **ProdutoRequestDto**, converte para a entidade de domínio Produto, executa a persistência através do método AddRange() da DbContext e retorna a coleção atualizada representada por **ProdutoResponseDto**.
