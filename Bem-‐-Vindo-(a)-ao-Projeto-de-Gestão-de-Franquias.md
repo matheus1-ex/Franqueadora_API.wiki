@@ -1,4 +1,4 @@
-Seja - Bem Vindo(a) ao Projeto de Gestão de Franquias feito com:
+Seja - Bem Vindo(a) ao Projeto de Gestão de Franquias, o projeto foi feito com:
 
 ![.NET 10](https://img.shields.io/badge/.NET%2010-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Entity Framework Core](https://img.shields.io/badge/EF%20Core%2010.x-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
