@@ -1,0 +1,1 @@
+Gerencia o catálogo central de itens comercializados na rede franqueada.
